@@ -1,3 +1,3 @@
-Commandes essentielles pour naviguer sur dans un terminal
+**Commandes essentielles pour naviguer sur dans un terminal**
 
-pour se déplacer
+pour se déplacer 
