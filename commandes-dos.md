@@ -25,7 +25,7 @@
 * **rm [nom du fichier]** est utilisée pour supprimer des fichiers dans un répertoire
 * **find** permet de rechercher des fichiers dans un répertoire spécifique **ex**: **_find -name filename.txt_**
 * **grep**  Elle vous permet de trouver un mot en parcourant tous les textes d’un fichier spécifique **ex:**_**grep blue notepad.txt**_
-* **head [option][nom du fichier]**permet de visualiser les dix premières lignes d’un texte
+* **head [option][nom du fichier]** permet de visualiser les dix premières lignes d’un texte
 * **tail [option][fichier]** affiche les dix dernières lignes d’un fichier. Elle permet aux utilisateurs de vérifier si un fichier contient de nouvelles données ou de lire les messages d’erreur
 * **diff** compare deux contenus d’un fichier ligne par ligne **ex:** _**diff [option] file1 file2**_
 * **chmod** est une commande courante qui modifie les droits de lecture, d’écriture et d’exécution d’un fichier ou d’un répertoire **ex:** _**chmod 777note.txt**_
