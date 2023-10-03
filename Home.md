@@ -6,4 +6,4 @@
 *  **cd ..** pour quitter du répertoire courant vers le répertoire parent 
 
 **pour le répertoire **
-**pwd**  pour trouver le chemin de votre répertoire de travail actuel
+* **pwd**  pour trouver le chemin de votre répertoire de travail actuel
