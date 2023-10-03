@@ -11,7 +11,18 @@
 
 **tout sur ls **
 * **ls **  répertorie les fichiers et les répertoires d’un système
-  options 
+   
 * **ls -R** dresse la liste de tous les fichiers contenus dans les sous-répertoires.
 * **ls -a** affiche les fichiers cachés en plus des fichiers visibles.
 * **ls -lh** affiche la taille des fichiers dans des formats facilement lisibles, tels que MB, GB et TB
+
+**cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encrant 
+
+
+
+
+
+
+
+
+
