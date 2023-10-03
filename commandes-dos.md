@@ -21,9 +21,9 @@
 * **cp** permet de copier des fichiers ou des répertoires et leur contenu(**_Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple_**)
 * **mv** sert principalement à déplacer et à renommer des fichiers et des répertoires
 * **mkdir** permet de créer un ou plusieurs répertoires en une seule fois 
-* **rmdir **Pour supprimer définitivement un répertoire vide
+* **rmdir** Pour supprimer définitivement un répertoire vide
 * **rm [nom du fichier]** est utilisée pour supprimer des fichiers dans un répertoire
-* **find**permet de rechercher des fichiers dans un répertoire spécifique **ex**: **_find -name filename.txt_**
+* **find** permet de rechercher des fichiers dans un répertoire spécifique **ex**: **_find -name filename.txt_**
 * **grep**  Elle vous permet de trouver un mot en parcourant tous les textes d’un fichier spécifique **ex:**_**grep blue notepad.txt**_
 * **head [option][nom du fichier]**permet de visualiser les dix premières lignes d’un texte
 * **tail [option][fichier]** affiche les dix dernières lignes d’un fichier. Elle permet aux utilisateurs de vérifier si un fichier contient de nouvelles données ou de lire les messages d’erreur
