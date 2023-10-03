@@ -10,7 +10,7 @@
 * **pwd**  pour trouver le chemin de votre répertoire de travail actuel
 
 ## tout sur ls 
-* **ls **  répertorie les fichiers et les répertoires d’un système
+* **ls**  répertorie les fichiers et les répertoires d’un système
    
 * **ls -R** dresse la liste de tous les fichiers contenus dans les sous-répertoires.
 * **ls -a** affiche les fichiers cachés en plus des fichiers visibles.
