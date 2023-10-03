@@ -28,8 +28,7 @@
 * **head [option][nom du fichier] **permet de visualiser les dix premières lignes d’un texte
 * **tail [option][fichier]** affiche les dix dernières lignes d’un fichier. Elle permet aux utilisateurs de vérifier si un fichier contient de nouvelles données ou de lire les messages d’erreur
 * **diff** compare deux contenus d’un fichier ligne par ligne **ex:** _**diff [option] file1 file2**_
-* **chmod** est une commande courante qui modifie les droits de lecture, d’écriture et d’exécution d’un fichier ou d’un répertoire **ex:** _**chmod 777 
-* note.txt**_
+* **chmod** est une commande courante qui modifie les droits de lecture, d’écriture et d’exécution d’un fichier ou d’un répertoire **ex:** _**chmod 777note.txt**_
 * **kill [signal_option] pid** pour mettre fin manuellement à un programme qui ne répond pas
 * **ping [option] [nom_d’hôte ou_adresse_IP]** pour vérifier si un réseau ou un serveur est joignable
 * **man [nom_de_la_commande]** fournit un manuel d’utilisation de toutes les commandes 
