@@ -18,7 +18,7 @@
 
 ## les autres commandes 
 * **cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encran
-*  **cp** permet de copier des fichiers ou des répertoires et leur contenu(_Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple_)
+*  **cp** permet de copier des fichiers ou des répertoires et leur contenu(**_Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple_**)
 
 
 
