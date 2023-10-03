@@ -17,8 +17,12 @@
 * **ls -lh** affiche la taille des fichiers dans des formats facilement lisibles, tels que MB, GB et TB
 
 ## les autres commandes 
-* **cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encran
-*  **cp** permet de copier des fichiers ou des répertoires et leur contenu(**_Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple_**)
+*  **cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encran
+*   **cp** permet de copier des fichiers ou des répertoires et leur contenu(**_Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple_**)
+* **mv** sert principalement à déplacer et à renommer des fichiers et des répertoires
+* **mkdir** permet de créer un ou plusieurs répertoires en une seule fois 
+* **rmdir **Pour supprimer définitivement un répertoire vide
+* **rm[nom du fichier]** est utilisée pour supprimer des fichiers dans un répertoire
 
 
 
