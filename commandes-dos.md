@@ -35,7 +35,7 @@
 * **man [nom_de_la_commande]** fournit un manuel d’utilisation de toutes les commandes 
 * **echo [chaîne]** est un utilitaire intégré qui affiche une ligne de texte ou une chaîne de caractères sur la sortie standard.
 * **zip** pour compresser vos fichiers dans un fichier ZIP **ex:** _**zip archive.zip note.txt**_
-* **unzip** pour décompresser un fichier **ex:** _**unzip archive.zip **_
+* **unzip** pour décompresser un fichier **ex:** _**unzip archive.zip**_
 
 
 
