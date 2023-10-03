@@ -1,21 +1,22 @@
 **Commandes essentielles pour naviguer sur dans un terminal**
 
-## **pour se déplacer** 
+## pour se déplacer
 *  **cd** nom nom du fichier qu'on souhaite atteindre 
 *  **cd -** pour aller dans le répertoire précèdent 
 *  **cd ..** pour quitter du répertoire courant vers le répertoire parent 
 **cd ~[nom d’utilisateur]** permet d’accéder au répertoire personnel d’un autre utilisateur
 
-**pour le répertoire **
+## pour le répertoire 
 * **pwd**  pour trouver le chemin de votre répertoire de travail actuel
 
-## **tout sur ls **
+## tout sur ls 
 * **ls **  répertorie les fichiers et les répertoires d’un système
    
 * **ls -R** dresse la liste de tous les fichiers contenus dans les sous-répertoires.
 * **ls -a** affiche les fichiers cachés en plus des fichiers visibles.
 * **ls -lh** affiche la taille des fichiers dans des formats facilement lisibles, tels que MB, GB et TB
 
+## les autres commandes 
 **cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encrant 
 
 
