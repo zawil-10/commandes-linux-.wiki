@@ -17,7 +17,10 @@
 * **ls -lh** affiche la taille des fichiers dans des formats facilement lisibles, tels que MB, GB et TB
 
 ## les autres commandes 
-**cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encrant 
+* **cat[nom du fichier]**  elle afficher le contenue d'un fichier à la sortie standard c'est a dire a l'encran
+*  **cp** permet de copier des fichiers ou des répertoires et leur contenu(Pour copier un fichier du répertoire actuel vers un autre, entrez cp suivi du nom du fichier et du répertoire de destination. Par exemple)
+
+
 
 
 
