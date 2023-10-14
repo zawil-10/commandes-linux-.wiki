@@ -6,7 +6,7 @@ Notre mission consiste à développer une application de surveillance de sites w
 ## Objectifs du Projet
 L'application  doit fournir les fonctionnalités suivantes .
 
-**Tableau de Bord **
+**Tableau de Bord**
 * Afficher la liste de tous les sites surveillés.
 * Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
 * Faciliter l'identification des sites nécessitant une attention particulière.
@@ -15,7 +15,7 @@ L'application  doit fournir les fonctionnalités suivantes .
 * Surveiller en continu le statut de chaque site web.
 * Détecter les problèmes, y compris des indicateurs de performance (délai de chargement de la page, erreurs HTTP 500, problèmes de serveur ou de connectivité IP).
 
-**Interface en Ligne de Commande **
+**Interface en Ligne de Commande**
 * une interface en ligne de commande pour vérifier l'état d'un site spécifique.
 * Permettre la vérification des ports ouverts sur le serveur et du temps de chargement de la page d'accueil.
 **Configuration des Tests**
