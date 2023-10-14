@@ -36,7 +36,7 @@ L'application doit être conçue pour :
 * Posséder une architecture extensible pour l'ajout de nouveaux tests et fonctionnalités.
 * Garantir la sécurité et la confidentialité des données des clients.
 * Être déployable sur divers environnements d'hébergement (serveurs dédiés, VPS, services d'hébergement cloud).
-## Aspects fonctionnel
+## Aspects fonctionnels
 À la fin du projet, sont attendus 
 * Le code source de l'application.
 * Une documentation technique complète sur l'installation, la configuration et l'utilisation de l'application.
