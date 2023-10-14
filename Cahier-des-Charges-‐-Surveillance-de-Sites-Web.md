@@ -17,11 +17,11 @@ L'application  doit fournir les fonctionnalités suivantes :
 *Permettre la vérification des ports ouverts sur le serveur et du temps de chargement de la page d'accueil.
 **Configuration des Tests**
 *Permettre la configuration des tests pour chaque site.
-*Définir les tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
+* Définir les tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
 **Notifications**
 
-*Fournir un système de notification pour alerter en cas de problèmes sur les sites surveillés.
-*Assurer la compatibilité avec le poste de travail principal de l'utilisateur.
+* Fournir un système de notification pour alerter en cas de problèmes sur les sites surveillés.
+* Assurer la compatibilité avec le poste de travail principal de l'utilisateur.
 **Langage de Développement**
 * Développer l'application en Python, l'outil de travail principal de la cliente.
 ## Aspects Techniques
