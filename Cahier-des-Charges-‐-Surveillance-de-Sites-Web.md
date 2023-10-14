@@ -37,10 +37,10 @@ L'application doit être conçue pour :
 * Garantir la sécurité et la confidentialité des données des clients.
 * Être déployable sur divers environnements d'hébergement (serveurs dédiés, VPS, services d'hébergement cloud).
 ## Aspects fonctionnel
-À la fin du projet,  sont attendus :
-*Le code source de l'application.
-*Une documentation technique complète sur l'installation, la configuration et l'utilisation de l'application.
-*Une formation de base pour l'utilisateur sur l'utilisation de l'application et du suivis de l’application  .
+À la fin du projet, sont attendus 
+* Le code source de l'application.
+* Une documentation technique complète sur l'installation, la configuration et l'utilisation de l'application.
+* Une formation de base pour l'utilisateur sur l'utilisation de l'application et du suivis de l’application  .
 ## Durée du Projet
 Le projet devrait être achevé dans un délai d'un mois à partir de la date de démarrage.
 ## Budget
