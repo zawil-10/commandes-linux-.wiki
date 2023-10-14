@@ -44,5 +44,5 @@ L'application doit être conçue pour :
 ## Durée du Projet
 Le projet devrait être achevé dans un délai d'un mois à partir de la date de démarrage.
 ## Budget
-Le budget alloué au projet est de 5000€.
+Le budget alloué au projet est de 7000€.
 
