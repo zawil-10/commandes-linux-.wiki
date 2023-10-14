@@ -18,9 +18,11 @@ L'application  doit fournir les fonctionnalités suivantes .
 **Interface en Ligne de Commande**
 * une interface en ligne de commande pour vérifier l'état d'un site spécifique.
 * Permettre la vérification des ports ouverts sur le serveur et du temps de chargement de la page d'accueil.
+
 **Configuration des Tests**
 * Permettre la configuration des tests pour chaque site.
 * Définir les tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
+
 **Notifications**
 * Fournir un système de notification pour alerter en cas de problèmes sur les sites surveillés.
 * Assurer la compatibilité avec le poste de travail principal de l'utilisateur.
